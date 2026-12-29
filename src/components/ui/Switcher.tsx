@@ -21,8 +21,8 @@ export default function Switcher<T>(props: SwitcherProps<T>): JSX.Element {
     <div
       class={`
         inline-flex
-        divide-x divide-gray-300
-        border border-gray-300
+        divide-x divide-gray-300 dark:divide-neutral-700
+        border border-gray-300 dark:border-neutral-700
         rounded-md
         overflow-hidden
         ${props.class ?? ""}
@@ -47,9 +47,10 @@ export default function Switcher<T>(props: SwitcherProps<T>): JSX.Element {
                 focus:outline-none
                 ${
                   isActive()
-                    ? (props.activeClass ?? "bg-gray-200 font-semibold")
+                    ? (props.activeClass ??
+                      "bg-gray-200 text-gray-900 font-semibold dark:bg-neutral-700 dark:text-neutral-100")
                     : (props.inactiveClass ??
-                      "bg-white text-gray-700 cursor-pointer")
+                      "bg-white text-gray-700 cursor-pointer dark:bg-neutral-900 dark:text-neutral-300 dark:hover:bg-neutral-800")
                 }
                 ${props.optionClass ?? ""}
               `}

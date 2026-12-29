@@ -65,11 +65,15 @@ export default function ImagePasteHandler() {
         />
       </div>
 
-      <p class="text-gray-600 text-center">
+      <p class="text-center text-gray-600 dark:text-neutral-400">
         {"Paste an image with "}
-        <kbd class="px-1.5 py-0.5 bg-gray-200 rounded">Ctrl+V</kbd>
+        <kbd class="rounded bg-gray-200 px-1.5 py-0.5 text-gray-800 dark:bg-neutral-800 dark:text-neutral-200">
+          Ctrl+V
+        </kbd>
         {" / "}
-        <kbd class="px-1.5 py-0.5 bg-gray-200 rounded">Cmd+V</kbd>
+        <kbd class="rounded bg-gray-200 px-1.5 py-0.5 text-gray-800 dark:bg-neutral-800 dark:text-neutral-200">
+          Cmd+V
+        </kbd>
       </p>
 
       <Show when={image()}>
@@ -78,7 +82,7 @@ export default function ImagePasteHandler() {
             <img
               src={img().previewUrl}
               alt="Pasted preview"
-              class="max-w-full max-h-100 object-contain rounded-lg border border-gray-300 shadow-sm"
+              class="max-h-100 max-w-full rounded-lg border border-gray-300 bg-white object-contain shadow-sm dark:border-neutral-700 dark:bg-neutral-900"
             />
 
             <div class="mt-5 flex gap-3">

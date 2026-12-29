@@ -7,4 +7,23 @@ const title = "Base64 decoder/encoder";
 const description = title;
 ---
 
-<Layout {title} {description}> <App client:load /> </Layout>
+<Layout {title} {description}>
+  <div
+    class="mx-auto flex min-h-screen w-full max-w-3xl flex-col gap-4 px-4 py-10 sm:px-6"
+  >
+    <div class="space-y-1">
+      <a
+        href="/"
+        class="text-sm text-neutral-600 underline-offset-4 hover:underline dark:text-neutral-400"
+        >← Back</a
+      >
+      <h1 class="text-2xl font-semibold text-neutral-900 dark:text-neutral-100">
+        {title}
+      </h1>
+      <p class="text-sm text-neutral-600 dark:text-neutral-400">
+        Encode text to Base64 or decode Base64 back to text.
+      </p>
+    </div>
+    <App client:load />
+  </div>
+</Layout>
